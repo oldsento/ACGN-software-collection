@@ -1,4 +1,7 @@
 ![img](https://hitscounter.dev/api/hit?url=https://github.com/oldsento/ACGN-software-collection&label=&icon=eye&color=%2380cbc4&message=&style=flat&tz=UTC)
+
+### 还有本帖没有提到的欢迎补充/提交
+
 ## ​动漫类型：
 
 1，AnimeSearcher（pc/桌面端）
